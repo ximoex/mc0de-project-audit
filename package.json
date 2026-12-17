@@ -1,0 +1,43 @@
+{
+  "name": "mc0de-project-audit",
+  "version": "1.0.4",
+  "description": "mC0de Project Audit — Local Project Scanner & Codebase Health Auditor",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-project-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-project-audit/issues"
+  },
+  "main": "mc0de-project-audit.cjs",
+  "bin": {
+    "mc0de-project-audit": "./mc0de-project-audit.cjs"
+  },
+  "files": [
+    "mc0de-project-audit.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "scripts": {
+    "start": "node mc0de-project-audit.cjs",
+    "test": "node test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "project-audit",
+    "project",
+    "audit",
+    "codebase",
+    "static-analysis",
+    "wordpress"
+  ]
+}
